@@ -1,4 +1,6 @@
 Default configuration
+you can store it under
+~/.config/asha_manager/config.json
 ```
 {
     "Devices": {
