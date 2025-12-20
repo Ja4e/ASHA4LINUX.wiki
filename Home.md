@@ -76,7 +76,7 @@ Default configuration
         "Monitor_Interval": 1.0
     },
     "Blacklist": [
-        "AudioStream Adapter DFU"
+        "AudioStream Adapter DFU",
         "DFU"
     ]
 }
@@ -84,6 +84,12 @@ Default configuration
 
 you can add multiple names in primary or secondary as a dictionary and choose one of them if its connected.
 
-if using "AudioCombiner" section please use "pactl list short sinks" in your terminal to find the connected sink name. Its persistent.
+Third audio devices is going to be necessary since human only have 2 ears... tell me if you want to have another option that can port full audio to third devices so you guys can listen together.
 
-have fun
+if using "AudioCombiner" section please use "pactl list short sinks" in your terminal to find the connected sink name. Its persistent.
+I can try to make it to listen for the pactl subscribe for audio changes and names but that is going to be a hassle and prone to errors so this will be done manually instead. In future, I can try to make it into GUI so everything can be done easily.
+
+This is hard anyway
+
+have fun :D
+
