@@ -97,3 +97,8 @@ have fun :D
 
 Make an Issue section call to add an option to disable or enable just for the audio delay section for some niche reasons if you needed
 
+hmm 
+there is some connecting patterns when this audiostream adapter is detected within a certain connection gives you guaranteed connection
+
+if you experiencing delays after connection for both devices
+try downgrade the libwireplumber wireplumber to 0.5.12 version
