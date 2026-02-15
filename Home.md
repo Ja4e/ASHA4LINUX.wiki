@@ -104,3 +104,4 @@ if you experiencing delays after connection for both devices
 try downgrade the libwireplumber wireplumber to 0.5.12 version
 
 please do not update to bluez 5.86 until next update given
+https://github.com/bluez/bluez/issues/1896
