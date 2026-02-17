@@ -107,3 +107,4 @@ please do not update to bluez 5.86 until next update given
 https://github.com/bluez/bluez/issues/1896
 
 updates are underway to fix this
+be warned that this update will be slightly more intrusive
