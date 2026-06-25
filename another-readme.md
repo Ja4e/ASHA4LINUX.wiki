@@ -59,16 +59,16 @@ ReconnectIntervals=1,1,2,3,5,8,13,21,34,55 # under policy section
 ```
 these may not suitable for all so just ignore them
 
-dont turn on if you have this particular MEDEL product:
-```
-Experimental = true
-```
+dont turn on if you uses this ASHA
+uncomment in that /etc/bluetooth/main.conf command to Experimental = true
+will cause DBus.Error:org.bluez.Error.Failed: Operation failed with ATT error: 0x48
 
-For people who has MEDEL's latest products it inbuilt low energy capabilities but not for audio streaming but rather for controlling and "find-my" app functionalities, and the audio stream adapter is for ble audio streaming capabilities but currently it does not work properly buecase My laptop has not managed to find them thus renders these passive advertising useless however I find pairing between two are more solid with it so its may or may not worthed it the latest updated program by a guy does proper active advertising connection between devices requires proper setup that requires you to uncomment in that /etc/bluetooth/main.conf command to Experimental = true but this isnt the case it causes problems which will report undocumented error: DBus.Error:org.bluez.Error.Failed: Operation failed with ATT error: 0x48 So for people who owns this device please do not enable this it will leads to problematic in reconnections.
+For people who has MEDEL's latest products it inbuilt low energy capabilities but not for audio streaming but rather for controlling and "find-my" app functionalities, and the audio stream adapter is for ble audio streaming capabilities.
 
+If it's connected sucessfully please do not unpair them because you got the security key to get connect them back, only unpair when your devices refused to connect them back multiple times and then try to attempt to repair them back. Usually for MEDEL's audiostream adapter requires the AudioKey 2 app on your mobile phone in the audiostream section to "update" them connect them back will give you higher chances to get it paired sucessfully usually sucess in one shot, one time, it somehow more reliable than having it your devices restarted multiple times to attempt it connect back.
+
+Usually, if connection returns try to restart this device and try to rerun the script. 
 Enable 2M PHY (optional):
-Each devices may present different result during the handshake connection will implement a feature to execute them on the go making it more configurable through json
-
 
 Check the existing phys
 sudo btmgmt phy
