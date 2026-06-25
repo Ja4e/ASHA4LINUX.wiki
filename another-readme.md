@@ -60,7 +60,10 @@ ReconnectIntervals=1,1,2,3,5,8,13,21,34,55 # under policy section
 these may not suitable for all so just ignore them
 
 dont turn on if you uses this ASHA
-uncomment in that /etc/bluetooth/main.conf command to Experimental = true
+uncomment in that 
+``` /etc/bluetooth/main.conf ```
+ command to 
+``` Experimental = true ``` 
 will cause DBus.Error:org.bluez.Error.Failed: Operation failed with ATT error: 0x48
 
 For people who has MEDEL's latest products it inbuilt low energy capabilities but not for audio streaming but rather for controlling and "find-my" app functionalities, and the audio stream adapter is for ble audio streaming capabilities.
